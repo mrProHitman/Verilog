@@ -1,0 +1,149 @@
+$date
+	Tue Jan 20 23:17:47 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_pipe_ex $end
+$var wire 10 ! F [9:0] $end
+$var parameter 32 " N $end
+$var reg 10 # A [9:0] $end
+$var reg 10 $ B [9:0] $end
+$var reg 10 % C [9:0] $end
+$var reg 10 & D [9:0] $end
+$var reg 1 ' clk $end
+$scope module dut $end
+$var wire 10 ( A [9:0] $end
+$var wire 10 ) B [9:0] $end
+$var wire 10 * C [9:0] $end
+$var wire 10 + D [9:0] $end
+$var wire 10 , F [9:0] $end
+$var wire 1 ' clk $end
+$var parameter 32 - N $end
+$var reg 10 . L12_D [9:0] $end
+$var reg 10 / L12_x1 [9:0] $end
+$var reg 10 0 L12_x2 [9:0] $end
+$var reg 10 1 L23_D [9:0] $end
+$var reg 10 2 L23_x3 [9:0] $end
+$var reg 10 3 L34_F [9:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1010 -
+b1010 "
+$end
+#0
+$dumpvars
+bx 3
+bx 2
+bx 1
+bx 0
+bx /
+bx .
+bx ,
+b0 +
+b0 *
+b0 )
+b0 (
+0'
+b0 &
+b0 %
+b0 $
+b0 #
+bx !
+$end
+#5000
+b10 &
+b10 +
+b10100 %
+b10100 *
+b101 $
+b101 )
+b1010 #
+b1010 (
+#10000
+b10 .
+b10010 0
+b1111 /
+1'
+#20000
+0'
+#25000
+b100 &
+b100 +
+b1111 %
+b1111 *
+b11 $
+b11 )
+b111 #
+b111 (
+#30000
+b10 1
+b100001 2
+b100 .
+b1011 0
+b1010 /
+1'
+#40000
+0'
+#45000
+b11 &
+b11 +
+b1100 %
+b1100 *
+b10 $
+b10 )
+b1000 #
+b1000 (
+#50000
+b1000010 !
+b1000010 ,
+b1000010 3
+b100 1
+b10101 2
+b11 .
+b1001 0
+1'
+#60000
+0'
+#65000
+b10 &
+b10 +
+b1001 %
+b1001 *
+b1 $
+b1 )
+b101 #
+b101 (
+#70000
+b1010100 !
+b1010100 ,
+b1010100 3
+b11 1
+b10011 2
+b10 .
+b111 0
+b110 /
+1'
+#80000
+0'
+#90000
+b111001 !
+b111001 ,
+b111001 3
+b10 1
+b1101 2
+1'
+#100000
+0'
+#110000
+b11010 !
+b11010 ,
+b11010 3
+1'
+#115000
